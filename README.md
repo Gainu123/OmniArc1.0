@@ -3,7 +3,7 @@
 Fast, lightweight portable archiver for Windows.  
 **No installation required** — just unpack and run `OmniArc.exe`.
 
-> [🇷🇺 Читать на русском (README_RU.md)](README_RU.md)
+
 
 ## Features
 - **Portable & lightweight:** single `.exe`, ~56 MB RAM when idle, 0% CPU.
